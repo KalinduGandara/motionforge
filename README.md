@@ -117,6 +117,7 @@ motionforge preview my_animation/scene.py
 | **Mirror Reflections** | `examples/mirror_reflections/` | Custom analytical math (`BodyType.NONE`), luminous persistent geometry |
 | **Chain Reaction** | `examples/chain_reaction/` | Ball activation, multiplication with entity caps, explosions, polyphony limits |
 | **Marble Race** | `examples/marble_race/` | Pymunk rigid-body physics, baffles, spinning paddles, leader HUD, fanfare |
+| **Escape or Freeze** | `examples/escape_freeze/` | Top-opening ring, progressive bounce limits, freeze/gray-out, Twinkle Star song, win/fail |
 
 ---
 
