@@ -1,0 +1,22 @@
+# Fast low-resolution draft preset for quick iteration
+video:
+  width: 540
+  height: 960
+  fps: 30
+  duration: 10.0
+  background: "#080810"
+
+simulation:
+  tick_rate: 120
+
+rendering:
+  antialiasing: true
+  glow: true
+  trails: true
+  particles: true
+
+export:
+  mode: streaming
+  codec: auto
+  quality: 26
+  hardware_encoding: true

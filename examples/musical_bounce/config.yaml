@@ -1,0 +1,58 @@
+video:
+  width: 1080
+  height: 1920
+  fps: 60
+  duration: 20.0
+  background: "#070714"
+  background_gradient: ["#0D0B28", "#05050F"]
+
+simulation:
+  tick_rate: 240
+  seed: 77
+
+physics:
+  backend: custom
+  gravity: [0, 740]
+  restitution: 1.0
+
+audio:
+  enabled: true
+  sample_rate: 48000
+  master_volume: 0.85
+  reverb: 0.34
+  collision_cooldown: 0.055
+
+scene:
+  notes:
+    - C4
+    - E4
+    - G4
+    - B4
+    - C5
+    - B4
+    - G4
+    - E4
+    - A3
+    - C4
+    - E4
+    - A4
+    - B4
+    - A4
+    - E4
+    - C4
+    - F3
+    - A3
+    - C4
+    - E4
+    - G4
+    - E4
+    - C4
+    - A3
+    - G3
+    - B3
+    - D4
+    - G4
+    - A4
+    - G4
+    - D4
+    - B3

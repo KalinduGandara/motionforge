@@ -1,0 +1,27 @@
+video:
+  width: 1080
+  height: 1920
+  fps: 60
+  duration: 25.0
+  background: "#070914"
+  background_gradient: ["#0D1128", "#05060D"]
+
+simulation:
+  tick_rate: 240
+  seed: 99
+
+physics:
+  backend: pymunk
+  gravity: [0, 920]
+  restitution: 0.8
+
+audio:
+  enabled: true
+  sample_rate: 48000
+  master_volume: 0.84
+  reverb: 0.2
+  collision_cooldown: 0.03
+
+scene:
+  track_half_width: 430
+  finish_y: 740

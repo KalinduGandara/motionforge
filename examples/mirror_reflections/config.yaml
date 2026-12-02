@@ -1,0 +1,29 @@
+video:
+  width: 1080
+  height: 1920
+  fps: 60
+  duration: 20.0
+  background: "#05060E"
+  background_gradient: ["#090B1C", "#030408"]
+
+simulation:
+  tick_rate: 240
+  seed: 21
+
+physics:
+  backend: custom
+  gravity: [0, 0]
+  restitution: 1.0
+
+audio:
+  enabled: true
+  sample_rate: 48000
+  master_volume: 0.78
+  reverb: 0.35
+  collision_cooldown: 0.04
+
+scene:
+  mirror_radius: 435
+  beam_count: 4
+  speed: 580
+  max_segments: 560

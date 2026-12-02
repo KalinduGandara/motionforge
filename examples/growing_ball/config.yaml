@@ -1,0 +1,30 @@
+video:
+  width: 1080
+  height: 1920
+  fps: 60
+  duration: 30.0
+  background: "#080810"
+  background_gradient: ["#0B071A", "#05050C"]
+
+simulation:
+  tick_rate: 240
+  seed: 42
+
+physics:
+  backend: custom
+  gravity: [0, 960]
+  restitution: 1.0
+
+audio:
+  enabled: true
+  sample_rate: 48000
+  master_volume: 0.85
+  reverb: 0.2
+
+scene:
+  ring_radius: 430
+  ball_radius: 22
+  growth_per_collision: 7.0
+  max_radius: 416
+  ball_speed_x: 320
+  ball_speed_y: -180

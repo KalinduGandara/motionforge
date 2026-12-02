@@ -1,0 +1,16 @@
+# Standard 16:9 HD landscape preset
+video:
+  width: 1920
+  height: 1080
+  fps: 60
+  duration: 30.0
+  background: "#080810"
+
+simulation:
+  tick_rate: 240
+
+export:
+  mode: streaming
+  codec: auto
+  quality: 20
+  hardware_encoding: true

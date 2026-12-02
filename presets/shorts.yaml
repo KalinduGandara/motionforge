@@ -1,0 +1,16 @@
+# Vertical 9:16 preset for Reels, TikTok, and YouTube Shorts
+video:
+  width: 1080
+  height: 1920
+  fps: 60
+  duration: 30.0
+  background: "#080810"
+
+simulation:
+  tick_rate: 240
+
+export:
+  mode: streaming
+  codec: auto
+  quality: 20
+  hardware_encoding: true
