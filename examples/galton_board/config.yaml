@@ -1,0 +1,34 @@
+video:
+  width: 1080
+  height: 1920
+  fps: 60
+  duration: 25.0
+  background: "#06070F"
+  background_gradient: ["#0C0D22", "#040409"]
+
+simulation:
+  tick_rate: 120
+  seed: 2026
+
+physics:
+  backend: custom
+  gravity: [0, 0]
+
+audio:
+  enabled: true
+  sample_rate: 48000
+  master_volume: 0.85
+  max_polyphony: 32
+  reverb: 0.25
+
+scene:
+  rows: 12
+  balls: 320
+  drop_every: 0.055       # seconds between drops
+  hop_time: 0.085         # seconds per peg row
+  peg_spacing: 66
+  row_height: 50
+  ball_radius: 8.5
+  balls_per_stack_row: 3
+  top_y: -640
+  floor_y: 820

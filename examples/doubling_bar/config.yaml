@@ -1,0 +1,31 @@
+video:
+  width: 1080
+  height: 1920
+  fps: 60
+  duration: 25.0
+  background: "#070812"
+  background_gradient: ["#0B0C20", "#04040A"]
+
+simulation:
+  tick_rate: 240
+  seed: 7
+
+physics:
+  backend: custom
+  gravity: [0, 0]
+  restitution: 1.0
+
+audio:
+  enabled: true
+  sample_rate: 48000
+  master_volume: 0.85
+  reverb: 0.2
+
+scene:
+  ring_radius: 430
+  ball_radius: 22
+  max_balls: 250
+  bar_gap: 140       # bar length = diameter - bar_gap; each end gap must exceed a ball diameter
+  bar_speed: 2.0     # rad/s
+  split_speed: 520
+  split_cooldown: 0.3

@@ -1,0 +1,35 @@
+video:
+  width: 1080
+  height: 1920
+  fps: 60
+  duration: 35.0          # scene ends 3s after the winner, usually sooner
+  background: "#07070F"
+  background_gradient: ["#140A1E", "#05050B"]
+
+simulation:
+  tick_rate: 240
+  seed: 11
+
+physics:
+  backend: custom
+  gravity: [0, 0]
+  restitution: 1.0
+
+audio:
+  enabled: true
+  sample_rate: 48000
+  master_volume: 0.85
+  max_polyphony: 24
+  reverb: 0.18
+  collision_cooldown: 0.04
+
+scene:
+  fighters: 8
+  hp: 5
+  speed: 600
+  ball_radius: 34
+  kill_bonus: 3           # HP gained per knockout
+  grow_per_kill: 6        # px of radius gained per knockout
+  ring_start: 470
+  ring_end: 175
+  shrink_seconds: 24

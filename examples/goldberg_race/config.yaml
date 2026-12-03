@@ -1,0 +1,33 @@
+video:
+  width: 1080
+  height: 1920
+  fps: 60
+  duration: 120.0
+  background: "#070914"
+  background_gradient: ["#0D1128", "#05060D"]
+
+simulation:
+  tick_rate: 240
+  seed: 7
+
+physics:
+  backend: pymunk
+  gravity: [0, 900]
+  restitution: 0.5
+
+audio:
+  enabled: true
+  sample_rate: 48000
+  master_volume: 0.82
+  reverb: 0.0
+  collision_cooldown: 0.04
+
+scene:
+  ball_radius: 18
+  release_time: 2.0
+  hopper_period: 3.2
+  hopper_open: 1.0
+  spinner_speed: 2.2
+  wheel_speed: 1.7
+  bumper_kick: 520
+  camera_lead: 380

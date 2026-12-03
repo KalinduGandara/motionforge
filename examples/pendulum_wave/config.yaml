@@ -1,0 +1,29 @@
+video:
+  width: 1080
+  height: 1920
+  fps: 60
+  duration: 30.0
+  background: "#05060E"
+  background_gradient: ["#0A0B1C", "#030308"]
+
+simulation:
+  tick_rate: 120
+  seed: 1
+
+physics:
+  backend: custom
+  gravity: [0, 0]
+
+audio:
+  enabled: true
+  sample_rate: 48000
+  master_volume: 0.85
+  reverb: 0.35
+
+scene:
+  pendulums: 15
+  cycle_seconds: 30     # all pendulums realign after this long
+  base_swings: 20       # swings per cycle for the longest pendulum; +1 for each shorter one
+  amplitude: 0.42       # radians
+  longest_length: 1150
+  pivot_y: -720

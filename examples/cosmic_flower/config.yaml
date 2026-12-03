@@ -1,0 +1,30 @@
+video:
+  width: 1080
+  height: 1920
+  fps: 60
+  duration: 24.0
+  background: "#03040A"
+  background_gradient: ["#090A1C", "#020205"]
+
+simulation:
+  tick_rate: 120
+  seed: 1
+
+physics:
+  backend: custom
+  gravity: [0, 0]
+
+audio:
+  enabled: true
+  sample_rate: 48000
+  master_volume: 0.85
+  reverb: 0.4
+
+scene:
+  outer: earth            # earth | venus | mars | mercury | jupiter
+  inner: venus
+  years: 8                # Earth/Venus repeat almost exactly every 8 years
+  line_every_days: 3
+  intro_seconds: 2
+  draw_seconds: 18
+  outer_orbit_px: 450

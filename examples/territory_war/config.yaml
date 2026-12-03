@@ -1,0 +1,29 @@
+video:
+  width: 1080
+  height: 1920
+  fps: 60
+  duration: 30.0
+  background: "#06070F"
+  background_gradient: ["#0B0C1E", "#04040A"]
+
+simulation:
+  tick_rate: 240
+  seed: 21
+
+physics:
+  backend: custom
+  gravity: [0, 0]
+  restitution: 1.0
+
+audio:
+  enabled: true
+  sample_rate: 48000
+  master_volume: 0.8
+  reverb: 0.15
+
+scene:
+  grid: 14          # tiles per side
+  cell_size: 60
+  ball_radius: 14
+  ball_speed: 900
+  board_y: 80
